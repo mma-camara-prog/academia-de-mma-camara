@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acerca de Nuestra Academia - Tipografía Clara</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        
+        :root {
+            --primary-color: crimson; 
+            --background-color: #121212; 
+            --text-color: #f0f0f0; 
+            --secondary-bg-color: #1e1e1e; 
+            --border-color: #333;
+            --accent-color: #ffcc00;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif; 
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        .contenedor {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+       
+        h1 {
+            text-align: center;
+            font-family: 'Oswald', sans-serif; /* Tipografía clara y consistente */
+            color: var(--text-color); 
+            font-size: clamp(2.5em, 6vw, 4em);
+            letter-spacing: 2px; /* Reducido para mayor claridad */
+            text-transform: uppercase;
+            margin-bottom: 50px;
+            border-bottom: 3px solid var(--primary-color); 
+            padding-bottom: 15px;
+            font-weight: 700; /* Negrita para el impacto */
+        }
+
+        /* --- Estilos para las Secciones Principales --- */
+        .seccion-info {
+            background-color: var(--secondary-bg-color); /* Gris oscuro */
+            padding: 40px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+            border: 1px solid var(--border-color);
+        }
+        
+        .seccion-info h2 {
+            font-family: 'Oswald', sans-serif; 
+            color: var(--accent-color); /* Títulos de sección en amarillo */
+            border-bottom: 3px solid var(--primary-color); 
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+        
+        /* --- Misión y Visión --- */
+        .mision-vision {
+            display: flex;
+            gap: 30px;
+        }
+
+        .bloque {
+            flex: 1;
+            padding: 25px;
+            border-radius: 6px;
+            background-color: var(--background-color); 
+            border-top: 5px solid var(--primary-color); 
+            color: var(--text-color);
+            transition: box-shadow 0.3s ease;
+        }
+
+        .bloque:hover {
+            box-shadow: 0 0 20px rgba(220, 20, 60, 0.5);
+        }
+        
+        .bloque h3 {
+            font-family: 'Oswald', sans-serif;
+            color: var(--primary-color); /* Títulos de bloque en Carmesí */
+            margin-top: 0;
+            font-size: 1.6em;
+            text-transform: uppercase;
+            font-weight: 500;
+        }
+
+        /* --- Galería de Imágenes --- */
+        .galeria-imagenes {
+            margin-top: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .imagen-item {
+            overflow: hidden;
+            border-radius: 4px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        .imagen-item img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            transition: transform 0.4s ease, filter 0.4s ease;
+            /* Filtro aplicado */
+            filter: brightness(0.7) grayscale(0.5); 
+        }
+
+        .imagen-item img:hover {
+            transform: scale(1.05);
+            /* Filtro removido al pasar el ratón */
+            filter: brightness(1) grayscale(0); 
+        }
+        
+        /* --- Responsividad --- */
+        @media (max-width: 768px) {
+            .mision-vision {
+                flex-direction: column; 
+            }
+        }
+        .btn-inicio {
+            display: block; 
+            width: 300px; 
+            max-width: 90%;
+            margin: 0 auto 40px auto; 
+            padding: 12px 25px;
+            background-color: var(--primary-color); 
+            color: white;
+            text-decoration: none;
+            text-align: center;
+            border-radius: 6px;
+            font-family: 'Oswald', sans-serif;
+            font-weight: 500;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            box-shadow: 0 4px 10px rgba(220, 20, 60, 0.4);
+        }
+
+        .btn-inicio:hover {
+            background-color: darkred; 
+            transform: translateY(-2px);
+        }
+        
+    </style>
+</head>
+<body>
+
+    <div class="contenedor">
+        
+        <h1>MÁS ACERCA DE NUESTRA ACADEMIA</h1>
+        <a href="index1.html" class="btn-inicio">Volver a Inicio</a> 
+        <section class="seccion-info">
+            <h2>Nuestra Esencia y Propósito</h2>
+            
+            <div class="mision-vision">
+                
+                <div class="bloque">
+                    <h3>Misión</h3>
+                    <p>
+                         Nuestra misión es formar atletas disciplinados, fuertes y comprometidos, promoviendo el desarrollo físico, mental y emocional a través del entrenamiento en distintas disciplinas
+                    </p>
+                </div>
+
+                <div class="bloque">
+                    <h3>Visión</h3>
+                    <p>
+                        Ser una academia reconocida a nivel local y nacional por la excelencia en la enseñanza de las artes marciales mixtas, formando deportistas íntegros, competitivos y con sólidos valores. Asi tmabien es competir en un torneo afuera del País, como Brasil, ya sea jiujitsu brasileño o MMA.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="seccion-info">
+            <h2>Nuestra Historia</h2>
+            <p>
+                La academia fue Fundada eL 26 DE ABRIL DEL 2013 por 6 PERSONAS AFICIONADAS por este deporte, René Vargas, Erich, Fernando, Alex Padilla, y nuestro ENTRENADOR ACTUAL PROF. CRISTIAN VASQUEZ LAGO. CAMARÁ nació de la pasión por la disciplina y el deseo de crear una comunidad. Lo que comenzó como una idea se transformó en un centro de entrenamiento, un lugar donde el respeto y la perseverancia son tan importantes como la técnica de combate.
+            </p>
+            <p>
+                 Prof. Cristian : Una de las Primeras Experiencias en un Torneo de Jiu-jitsu: Empezamos a entrenar para competir en el mesde mayo de 2014 teniamos casi medio año para entrenar, y participar en un torneo nacional en Cochabamba. Empezamos a prepararnos entre 8 personas  casi novatos. 
+                 A base de qué ellos querían competir  empezamos a entrenar con motivación y exigencia, para aumentar nuestro nivel. Y ponernos al nivel de las grandes ciudades como ser La Paz, Santa Cruz y Cochabamba, donde sus competidores tiene un excelente nivel. Pero en ese entonces CAMARÁ no era una Academia reconocida. Aun asi fuimos a competir, al ser nuestra primera vez en este tipo de Torneos,  no logramos estar entre los 3 primeros lugares. Pero eso no nos detuvo, mas al contrario fue para nostros ese empujon que necesitabamos. 
+
+                    Entonces empezamos a preparar a mas personas aficionada a este deporte, para cada torneo que nos sea posible, nuestro nivel y el nivel de los deportistas de esta Academia fue subiendo y subiendo. Empezamos a ganar mas torneos, que eran logros personales y de la Academia.
+            </p>
+            <p>
+                 En CAMARÁ, no solo te enseñamos a pelear; te enseñamos a vivir y disfrutar este deporte. Con el fin de siempre será formar jóvenes, que entrenan, que aman este deporte, que lleguen a ser campeones. Desde el primer momento en que decides participar en un torneo, tienen  que mentalizarse el Ganar.
+            </p>
+        </section>
+
+        <section class="seccion-info">
+            <h2>Imágenes de Nuestro Espacio</h2>
+            
+            <div class="galeria-imagenes">
+                
+                <div class="imagen-item">
+                    <img src="fotogrupal1.jpg" alt="Interior moderno de un aula de la academia.">
+                </div>
+                
+                <div class="imagen-item">
+                    <img src="fotogrupal2.jpg" alt="Estudiantes usando equipos en un laboratorio tecnológico.">
+                </div>
+                
+                <div class="imagen-item">
+                    <img src="fotogrupal3.jpg" alt="Vista exterior o fachada del edificio de la academia.">
+                </div>
+                
+                </div>
+            
+        </section>
+
+    </div>
+
+</body>
+</html>

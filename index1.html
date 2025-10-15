@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Academia de Artes Marciales Mixtas CAMARÁ</title>
+ <style>
+  html {
+  scroll-behavior: smooth;
+}
+@font-face {
+  font-family: 'promisesbrokendream'; 
+  src: url('PROMISESBROKENDREAM.woff2') format('woff2'), 
+       url('PROMISESBROKENDREAM.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+header h1 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: clamp(2.2em, 5.5vw, 3.2em);
+    letter-spacing: 1.5px; 
+    color: #FFFFFF; 
+    margin: 0 0 10px 0;
+    text-transform: uppercase;
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@400;700&display=swap');
+  :root {
+    --primary-color: crimson;
+    --background-color: #121212;
+    --text-color: #f0f0f0;
+    --secondary-bg-color: #1e1e1e; 
+    --border-color: #333;
+    --accent-color: #ffcc00;
+  }
+  body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: var(--background-color);
+    color: var(--text-color);
+  }
+  header, footer {
+    background: var(--background-color);
+    color: var(--text-color);
+    padding: 15px;
+    text-align: center;
+  }
+  nav a {
+    margin: 0 15px;
+    color: var(--text-color);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+  }
+  nav a:hover {
+    color: var(--primary-color);
+  }
+  .hero {
+    background: url('descarga.jpg') center/cover no-repeat;
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); 
+    z-index: 1;
+  }
+  .hero h1, .hero p, .hero .btn {
+    position: relative;
+    z-index: 2;
+  }
+.hero h1 {
+  font-family: 'promisesbrokendream', sans-serif; 
+  font-size: clamp(3em, 7vw, 6em);
+  text-transform: uppercase;
+  letter-spacing: 8px; 
+  text-shadow: 4px 4px 10px rgba(0,0,0,1); 
+  line-height: 1.1;
+  unicode-range: U+0020-007E, U+00A1-00FF; 
+}
+  .btn {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 15px 30px; 
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+    display: inline-block;
+  }
+  .btn:hover {
+    transform: translateY(-5px) scale(1.05); 
+    background-color: #b3002b;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+  }
+  section {
+    padding: 80px 20px; 
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .section-title {
+    text-align: center;
+    font-size: clamp(2em, 5vw, 3em);
+    margin-bottom: 40px;
+    position: relative;
+    padding-bottom: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+  .section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px; 
+    height: 4px; 
+    background: var(--primary-color);
+    border-radius: 2px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px; 
+    justify-content: center;
+  }
+  .box {
+    border: 1px solid var(--border-color);
+    background-color: var(--secondary-bg-color);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .box:hover {
+    transform: translateY(-8px); 
+    box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+  }
+  .box strong {
+    color: var(--primary-color);
+    display: block !important;
+    font-size: 1.3em !important;
+    margin-bottom: 5px !important;
+    text-align: center !important;
+  }
+  .box h3 {
+    color: var(--accent-color);
+  }
+  .box p, .box li {
+    line-height: 1.6;
+    text-align: center !important; 
+    margin-top: 5px !important;
+  }
+  .box.horario p:first-of-type {
+    color: var(--accent-color);
+    font-weight: bold;
+  }
+.logo-header {
+  width: clamp(90px, 20vw, 160px); 
+  height: auto;
+  flex-shrink: 0; 
+}
+@media (max-width: 768px) {
+  .logo-header {
+    width: clamp(30px, 8vw, 60px); 
+  }
+}
+  @media (max-width: 480px) {
+    .hero {
+      padding: 80px 15px;
+    }
+    .grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  .about-us p {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+  }
+  .location-info {
+    text-align: center;
+  }
+  .location-info iframe {
+    width: 100%;
+    max-width: 600px;
+    height: 300px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    margin-top: 20px;
+  }
+#entrenadores .section-title {
+    font-family: 'Oswald', sans-serif;
+}
+.trainer-simple-card {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    background-color: var(--secondary-bg-color); 
+    border-left: 5px solid var(--primary-color); 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5); 
+}
+.trainer-small-photo {
+    width: 150px;
+    height: 150px;
+    object-fit: cover; 
+    border-radius: 50%; 
+    border: 3px solid var(--primary-color);
+    margin-right: 15px; 
+    flex-shrink: 0;
+}
+.trainer-text-content {
+    text-align: left;
+}
+.trainer-text-content h3 {
+    font-family: 'Oswald', sans-serif; 
+    color: var(--primary-color); 
+    margin: 0 0 5px 0;
+    font-size: clamp(1.2em, 2.5vw, 1.4em);
+    text-transform: uppercase;
+}
+.trainer-text-content p {
+    color: var(--text-color); 
+    margin: 0;
+    line-height: 1.4;
+    font-size: clamp(0.8em, 1.5vw, 0.9em);
+}
+.trainer-simple-card:hover {
+    transform: translateY(-3px);
+    background-color: #2e2e2e; 
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.6);
+}
+.box.box-grande {
+    border: 1px solid var(--border-color);
+    background-color: var(--secondary-bg-color);
+    padding: 0; 
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden; 
+  }
+.box.box-grande:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+}
+
+.card-imagen {
+    width: 100%;
+    height: 200px; 
+    overflow: hidden;
+    position: relative;
+}
+
+.card-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.box.box-grande:hover .card-imagen img {
+    transform: scale(1.08); 
+}
+.card-contenido {
+    padding: 20px; 
+}
+
+.box strong {
+    color: var(--primary-color);
+    display: block !important;
+    font-size: 1.6em !important; 
+    margin-bottom: 5px !important;
+    text-align: center !important; 
+    font-family: 'Oswald', sans-serif !important;
+}
+
+.box p {
+    line-height: 1.6;
+    text-align: center !important; 
+    margin-top: 5px !important;
+    padding: 0;
+}
+.separated-section {
+    background-color: #1a1a1a;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+.box.box-grande {
+ border: 1px solid var(--border-color);
+ background-color: var(--secondary-bg-color);
+padding: 0;
+border-radius: 12px;
+box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+ transition: transform 0.3s ease, box-shadow 0.3s ease;
+ overflow: hidden;
+} 
+.box.box-grande:hover {
+transform: translateY(-8px);
+ box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+}
+
+.stats-section {
+    background-color: var(--secondary-bg-color);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.stats-grid {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 40px;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 15px;
+    flex-basis: 200px; 
+}
+
+.stat-number {
+    font-family: 'Oswald', sans-serif;
+    font-size: 3.5em;
+    color: var(--accent-color);
+    margin: 0;
+    line-height: 1;
+    font-weight: 700;
+}
+
+.stat-description {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.1em;
+    color: var(--text-color);
+    margin-top: 5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 500;
+}
+
+.stats-intro-text {
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    .stats-grid {
+        justify-content: center;
+    }
+    .stat-item {
+        flex-basis: 45%; 
+    }
+}
+.box.box-grande {
+    border: 1px solid var(--border-color);
+    background-color: var(--secondary-bg-color);
+    padding: 0;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+    text-align: left; 
+}
+
+.box.box-grande:hover {
+    transform: translateY(-8px); 
+    box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+}
+
+.card-imagen {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    position: relative; 
+    background-color: #222; 
+}
+
+.card-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    object-position: top center;
+    filter: brightness(0.7) grayscale(0.2); 
+    transition: transform 0.4s ease, filter 0.4s ease;
+    padding: 0; \
+}
+
+.box.box-grande:hover .card-imagen img {
+    transform: scale(1.05); 
+    filter: brightness(0.9) grayscale(0); 
+}
+
+.etiqueta-rol {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 5px 10px;
+    font-size: 0.8em;
+    font-weight: bold;
+    border-radius: 5px;
+    text-transform: uppercase;
+    z-index: 10;
+    letter-spacing: 1px;
+}
+
+.card-contenido {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    height: auto; 
+}
+
+.card-contenido strong {
+    color: var(--text-color); 
+    display: block; 
+    font-size: 1.8em !important; 
+    margin-bottom: 5px;
+    text-align: left !important; 
+    font-family: 'Oswald', sans-serif !important;
+}
+
+.card-contenido h3 {
+    color: var(--primary-color);
+    font-size: 1.1em;
+    margin: 0 0 15px 0;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+}
+
+.card-contenido .descripcion-principal {
+    line-height: 1.6;
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-align: left !important;
+    font-size: 0.95em;
+    color: #ccc;
+}
+
+.card-contenido p.sub-titulo {
+    font-weight: bold;
+    color: var(--primary-color);
+    margin: 10px 0 5px 0;
+    text-transform: uppercase;
+    font-size: 0.9em;
+    text-align: left !important;
+}
+
+.etiquetas-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.etiqueta {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 0.75em;
+    font-weight: bold;
+    text-transform: uppercase;
+    flex-shrink: 0;
+}
+
+.logros-lista {
+    list-style: none;
+    padding: 0;
+    margin: 5px 0 20px 0;
+    text-align: left;
+}
+.logros-lista li {
+    font-size: 0.9em;
+    color: #ccc;
+    margin-bottom: 5px;
+    position: relative;
+    padding-left: 15px;
+    line-height: 1.4;
+}
+.logros-lista li::before {
+    content: '•'; 
+    color: var(--primary-color);
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+}
+
+.btn-perfil {
+    background-color: transparent;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+    padding: 10px 20px; 
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    text-align: center;
+    align-self: flex-start;   
+    margin-top: auto; 
+}
+.btn-perfil:hover {
+    background-color: var(--primary-color);
+    color: white;
+    transform: none; 
+    box-shadow: 0 4px 10px rgba(220, 20, 60, 0.5);
+}
+</style>
+</head>
+<body>
+<header>
+    <h1>
+        Academia de Artes Marciales Mixtas CAMARÁ 
+        <img src="logoCAMARÁ.png" alt="Logo CAMARÁ" class="logo-header">
+    </h1>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#horarios">Horarios</a>
+        <a href="#tienda">Productos</a>
+        <a href="#entrenadores">Entrenadores</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+<div class="hero" id="inicio">
+  <h1>¡Despierta tu guerrero interior!</h1>
+  <p>Boxeo • Jiu-jitsu • MMA • Kickboxing • Grampling • Muay Thai</p>
+  <a href="index3.html" class="btn">Más Información de la Academia</a>
+  <a href="#inscripcion" class="btn">Inscripción Online</a>
+  <a href="#ubicacion" class="btn">¿Dónde Estamos?</a>
+</div>
+
+<section>
+  <div class="section-title">¿Quiénes Somos?</div>
+  <p style="max-width: 800px; margin: auto;">
+    En la Academia de Artes Marciales Mixtas-CAMARÁ creemos que entrenar no solo es aprender golpes o llaves, sino también formar carácter, disciplina y confianza en uno mismo. Somos un espacio donde se mezclan el esfuerzo, la pasión y el compañerismo. Aquí trabajamos boxeo, jiujitsu y MMA, buscando que cada alumno mejore tanto en lo físico como en lo mental.
+  </p> 
+<section>
+    <div class="section-title">Nuestros Entrenamientos</div>
+    <div class="grid">
+        
+        <div class="box box-grande">
+            <div class="card-imagen">
+                <img src="boxeo..jfif" alt="Imagen de Boxeo">
+            </div>
+            <div class="card-contenido">
+                <strong>Boxeo</strong>
+                <p>El arte de la defensa y el ataque utilizando únicamente los puños.</p>
+            </div>
+        </div>
+        
+        <div class="box box-grande">
+            <div class="card-imagen">
+                <img src="kickboxing..jfif" alt="Imagen de Kickboxing">
+            </div>
+            <div class="card-contenido">
+                <strong>Kickboxing</strong>
+                <p>Combina la técnica de puños del Boxeo con la potencia dinámica de las patadas.</p>
+            </div>
+        </div>
+        
+        <div class="box box-grande">
+            <div class="card-imagen">
+                <img src="muaythai..jfif" alt="Imagen de Muay Thai">
+            </div>
+            <div class="card-contenido">
+                <strong>Muay Thai</strong>
+                <p>Una disciplina milenaria tailandesa que utiliza puños, codos, rodillas y patadas.</p>
+            </div>
+        </div>
+        
+        <div class="box box-grande">
+            <div class="card-imagen">
+                <img src="jiujitsubrasileño..jfif" alt="Imagen de Jiu-jitsu Brasileño">
+            </div>
+            <div class="card-contenido">
+                <strong>Jiu-jitsu Brasileño</strong>
+                <p>Un sistema de combate enfocado en llevar la pelea al suelo, inmovilizar y someter.</p>
+            </div>
+        </div>
+        
+        <div class="box box-grande">
+            <div class="card-imagen">
+                <img src="grampling..jfif" alt="Imagen de Grappling">
+            </div>
+            <div class="card-contenido">
+                <strong>Grappling</strong>
+                <p>Se centra en la lucha de suelo sin uniforme (No-Gi), incorporando elementos de la Lucha Libre y el Catch Wrestling.</p>
+            </div>
+        </div>
+        
+        <div class="box box-grande">
+            <div class="card-imagen">
+                <img src="MMA..jfif" alt="Imagen de MMA">
+            </div>
+            <div class="card-contenido">
+                <strong>MMA</strong>
+                <p>La disciplina más completa y moderna. Combina e integra todas las disciplinas.</p>
+            </div>
+        </div>
+</section>
+<section>   
+<section id="horarios"> 
+<div class="section-title">Horarios</div>
+    </section>
+
+    <div class="grid"id="horarios-por-dia-cards" style="display: flex; gap: 20px; flex-wrap: wrap; justify-content: center;">
+
+    <div class="dia-card" style="border: 1px solid #ccc; padding: 20px; border-radius: 8px; width: 300px; box-shadow: 2px 2px 10px rgba(0,0,0,0.1); text-align: center; margin-bottom: 20px;">
+        
+        <h3 style="background-color: #f7f7f7; color: #cc0000; padding: 10px 0; margin: -20px -20px 20px -20px; border-top-left-radius: 8px; border-top-right-radius: 8px;">
+            LUNES
+        </h3>
+
+        <div style="border-bottom: 1px dashed #ddd; padding-bottom: 15px; margin-bottom: 15px;">
+            <h4 style="margin: 5px 0; color: #444;">MAÑANA</h4>
+            <p style="font-weight: bold; margin: 5px 0;">⏰ 9:00 AM – 10:00 AM</p>
+            <p style="margin: 5px 0;">👦 Menores de 13 años</p>
+            <p style="margin: 5px 0; font-weight: bold; color: #007bff;">Jiu-jitsu Brasileño</p>
+        </div>
+
+        <div style="padding-bottom: 15px;">
+            <h4 style="margin: 5px 0; color: #444;">NOCHE</h4>
+            <p style="font-weight: bold; margin: 5px 0;">⏰ 8:00 PM – 10:00 PM</p>
+            <p style="margin: 5px 0;">👨‍👩‍👧 Mayores de 13 años</p>
+            <p style="margin: 5px 0; font-weight: bold; color: #007bff;">Jiu-jitsu Brasileño</p>
+        </div>
+    </div>
+
+    <div class="dia-card" style="border: 1px solid #ccc; padding: 20px; border-radius: 8px; width: 300px; box-shadow: 2px 2px 10px rgba(0,0,0,0.1); text-align: center; margin-bottom: 20px;">
+        
+        <h3 style="background-color: #f7f7f7; color: #cc0000; padding: 10px 0; margin: -20px -20px 20px -20px; border-top-left-radius: 8px; border-top-right-radius: 8px;">
+            MARTES
+        </h3>
+
+        <div style="border-bottom: 1px dashed #ddd; padding-bottom: 15px; margin-bottom: 15px;">
+            <h4 style="margin: 5px 0; color: #444;">MAÑANA</h4>
+            <p style="font-weight: bold; margin: 5px 0;">⏰ 9:00 AM – 10:00 AM</p>
+            <p style="margin: 5px 0;">👦 Menores de 13 años</p>
+            <p style="margin: 5px 0; font-weight: bold; color: #007bff;">Boxeo, Kickboxing y Muay Thai</p>
+        </div>
+
+        <div style="padding-bottom: 15px;">
+            <h4 style="margin: 5px 0; color: #444;">NOCHE</h4>
+            <p style="font-weight: bold; margin: 5px 0;">⏰ 8:00 PM – 10:00 PM</p>
+            <p style="margin: 5px 0;">👨‍👩‍👧 Mayores de 13 años</p>
+            <p style="margin: 5px 0; font-weight: bold; color: #007bff;">Boxeo, Kickboxing y Muay Thai</p>
+        </div>
+    </div>
+
+    <div class="dia-card" style="border: 1px solid #ccc; padding: 20px; border-radius: 8px; width: 300px; box-shadow: 2px 2px 10px rgba(0,0,0,0.1); text-align: center; margin-bottom: 20px;">
+        
+        <h3 style="background-color: #f7f7f7; color: #cc0000; padding: 10px 0; margin: -20px -20px 20px -20px; border-top-left-radius: 8px; border-top-right-radius: 8px;">
+            MIÉRCOLES
+        </h3>
+
+        <div style="border-bottom: 1px dashed #ddd; padding-bottom: 15px; margin-bottom: 15px;">
+            <h4 style="margin: 5px 0; color: #444;">MAÑANA</h4>
+            <p style="font-weight: bold; margin: 5px 0;">⏰ 9:00 AM – 10:00 AM</p>
+            <p style="margin: 5px 0;">👦 Menores de 13 años</p>
+            <p style="margin: 5px 0; font-weight: bold; color: #007bff;">Jiu-jitsu Brasileño</p>
+        </div>
+
+        <div style="padding-bottom: 15px;">
+            <h4 style="margin: 5px 0; color: #444;">NOCHE</h4>
+            <p style="font-weight: bold; margin: 5px 0;">⏰ 8:00 PM – 10:00 PM</p>
+            <p style="margin: 5px 0;">👨‍👩‍👧 Mayores de 13 años</p>
+            <p style="margin: 5px 0; font-weight: bold; color: #007bff;">Jiu-jitsu Brasileño</p>
+        </div>
+    </div>
+
+    <div class="dia-card" style="border: 1px solid #ccc; padding: 20px; border-radius: 8px; width: 300px; box-shadow: 2px 2px 10px rgba(0,0,0,0.1); text-align: center; margin-bottom: 20px;">
+        
+        <h3 style="background-color: #f7f7f7; color: #cc0000; padding: 10px 0; margin: -20px -20px 20px -20px; border-top-left-radius: 8px; border-top-right-radius: 8px;">
+            JUEVES
+        </h3>
+
+        <div style="border-bottom: 1px dashed #ddd; padding-bottom: 15px; margin-bottom: 15px;">
+            <h4 style="margin: 5px 0; color: #444;">MAÑANA</h4>
+            <p style="font-weight: bold; margin: 5px 0;">⏰ 9:00 AM – 10:00 AM</p>
+            <p style="margin: 5px 0;">👦 Menores de 13 años</p>
+            <p style="margin: 5px 0; font-weight: bold; color: #007bff;">Boxeo, Kickboxing y Muay Thai</p>
+        </div>
+
+        <div style="padding-bottom: 15px;">
+            <h4 style="margin: 5px 0; color: #444;">NOCHE</h4>
+            <p style="font-weight: bold; margin: 5px 0;">⏰ 8:00 PM – 10:00 PM</p>
+            <p style="margin: 5px 0;">👨‍👩‍👧 Mayores de 13 años</p>
+            <p style="margin: 5px 0; font-weight: bold; color: #007bff;">Boxeo, Kickboxing y Muay Thai</p>
+        </div>
+    </div>
+
+    <div class="dia-card" style="border: 1px solid #ccc; padding: 20px; border-radius: 8px; width: 300px; box-shadow: 2px 2px 10px rgba(0,0,0,0.1); text-align: center; margin-bottom: 20px;">
+        
+        <h3 style="background-color: #f7f7f7; color: #cc0000; padding: 10px 0; margin: -20px -20px 20px -20px; border-top-left-radius: 8px; border-top-right-radius: 8px;">
+            VIERNES
+        </h3>
+
+        <div style="border-bottom: 1px dashed #ddd; padding-bottom: 15px; margin-bottom: 15px;">
+            <h4 style="margin: 5px 0; color: #444;">MAÑANA</h4>
+            <p style="font-weight: bold; margin: 5px 0;">⏰ 9:00 AM – 10:00 AM</p>
+            <p style="margin: 5px 0;">👦 Menores de 13 años</p>
+            <p style="margin: 5px 0; font-weight: bold; color: #007bff;">Jiu-jitsu Brasileño</p>
+        </div>
+
+        <div style="padding-bottom: 15px;">
+            <h4 style="margin: 5px 0; color: #444;">NOCHE</h4>
+            <p style="font-weight: bold; margin: 5px 0;">⏰ 8:00 PM – 10:00 PM</p>
+            <p style="margin: 5px 0;">👨‍👩‍👧 Mayores de 13 años</p>
+            <p style="margin: 5px 0; font-weight: bold; color: #007bff;">Jiu-jitsu Brasileño</p>
+        </div>
+    </div>
+    </div>
+</section>
+<section id="tienda" class="separated-section">
+        <div class="section-title">Productos Oficiales de la Academia</div>
+        <div class="grid">
+            <div class="box">
+              <img src="polerabox.jpeg" alt="Polera Modelo 1" style="width: 100%; border-radius: 10px;">
+              <h3>Polera Modelo 1</h3>
+              <p>Diseño para Boxeo, Kickboxing y Muay Thai.</p>
+            </div>
+            <div class="box">
+              <img src="polerabjjj.jpeg" alt="Polera Modelo 2" style="width: 100%; border-radius: 10px;">
+              <h3>Polera Modelo 2</h3>
+              <p>Diseño para Jiu-jitsu y Grappling.</p>
+            </div>
+            <div class="box">
+              <img src="deportivo.jpeg" alt="Conjunto Deportivo" style="width: 100%; border-radius: 10px;">
+              <h3>Conjunto Deportivo</h3>
+              <p>Buso + Canguro oficial de la academia.</p>  
+            </div>
+            <div class="box">
+              <img src="kimono.png" alt="Gi de entrenamiento" style="width: 100%; border-radius: 10px;">
+              <h3>Gi Oficial</h3>
+              <p>Ideal para Jiu-jitsu y competencias.</p>
+            </div>
+        </div>
+    </section>
+<section id="entrenadores" class="separated-section">
+    <h2 class="section-title">Entrenadores</h2>
+    
+    <div class="grid">
+        
+        <div class="box box-grande">
+            <div class="card-imagen">
+                <img src="PROF2.jpeg" alt="Prof. Cristian Vasquez">
+            </div>
+            <div class="card-contenido">
+                <strong>Prof. Cristian Vasquez</strong>
+                <p>Especialista en Boxeo y Kickboxing con más de 10 años de experiencia. Asi mismo es el fundador de Academia CAMARÁ, compitiendo profesionalmente en MMA. Su filosofía combina técnica tradicional con métodos modernos de entrenamiento.</p>
+                <p style="font-style: italic; color: var(--primary-color);">Certificación: Maestro de Boxeo</p>
+            </div>
+        </div>
+        
+        <div class="box box-grande">
+            <div class="card-imagen">
+                <img src="PROF1.jpeg" alt="Mestre. Andre Costa">
+            </div>
+            <div class="card-contenido">
+                <strong>Mestre. Andre Costa</strong>
+                <p>Experto en Jiu-jitsu y MMA, cinturón negro y competidor internacional. Se especializa en jiu-jitsu brasileño y grappling.</p>
+                <p style="font-style: italic; color: var(--primary-color);">Certificación: Cinturón Negro 3er Dan</p>
+            </div>
+        </div>
+        <div class="box box-grande">
+            <div class="card-imagen">
+                <img src="PROF3.jpeg" alt="Mestre. Andre Costa">
+            </div>
+            <div class="card-contenido">
+                <strong>Prof. Alex Sivila</strong>
+                <p>Apoyo del equipo principal como instructor suplente. Su experiencia en boxeo amateur y conocimiento en acondicionamiento físico complementan perfectamente el programa de entrenamiento</p>
+                <p style="font-style: italic; color: var(--primary-color);">Certificación: Cinturón Negro 1er Dan</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section>
+<div class="stats-section">
+    <div class="section-title" style="margin-bottom: 20px;">Más que una Academia</div>
+    <p class="stats-intro-text">
+        En Academia CAMARÁ, no solo enseñamos técnicas de combate. Formamos **guerreros completos** que desarrollan disciplina, respeto, confianza y una mentalidad ganadora que se extiende más allá del tatami. Nuestros **instructores certificados** combinan años de experiencia competitiva con métodos de enseñanza modernos, creando un ambiente donde cada estudiante puede alcanzar su máximo potencial.
+    </p>
+    <div class="stats-grid">
+        <div class="stat-item">
+            <p class="stat-number">150+</p>
+            <p class="stat-description">Estudiantes Activos</p>
+        </div>
+        <div class="stat-item">
+            <p class="stat-number">3</p>
+            <p class="stat-description">Instructores Certificados</p>
+        </div>
+        <div class="stat-item">
+            <p class="stat-number">26+</p>
+            <p class="stat-description">Años de Experiencia</p>
+        </div>
+        <div class="stat-item">
+            <p class="stat-number">50+</p>
+            <p class="stat-description">Competidores Formados</p>
+        </div>
+    </div>
+</div>
+</section>
+<section id="inscripcion">
+  <div class="section-title">Inscripción Online</div>
+  <p style="text-align: center;">
+    Completa <a href="index2.html" class="btn">Inscripción Online</a> este formulario</a> y te contactaremos por WhatsApp.
+  </p>
+</section> 
+<section id="ubicacion">
+  <div class="section-title">Ubicación</div>
+  <p style="text-align: center;">
+    📍 Secretaria Municipal de Desarrollo Humano GAMO– Cerca de Clínica Cristo Rey, Oruro, Bolivia  
+    <br/><br/>
+    <iframe 
+      src="https://www.google.com/maps?q= Secretaria Municipal de Desarrollo Humano GAMO,+Oruro,+Bolivia&output=embed" 
+      width="300" 
+      height="200" 
+      style="border:0;" 
+      allowfullscreen="" 
+      loading="lazy" 
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </p>
+</section>
+
+<footer id="contacto">
+  <p>📱 WhatsApp: +591 000 00 000 | Facebook: @CAMARÁ-MMA</p>
+  <p>&copy; 2025 Academia de Artes Marciales Mixtas CAMARÁ</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Preinscripción - CAMARÁ</title>
+  <style>
+
+    body {
+      background-color: #111;
+      font-family: Arial, sans-serif;
+      color: white;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 600px;
+      margin: 50px auto;
+      background: #1a1a1a;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+    }
+   
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #f5f5f5; 
+  
+  font-family: 'Oswald', sans-serif; 
+  text-transform: uppercase;         
+  letter-spacing: 2px;
+  font-weight: 700;                 
+}
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 20px;
+      border: none;
+      border-radius: 5px;
+    }
+    button {
+      background-color: crimson;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      width: 100%;
+    }
+    button:hover {
+      background-color: darkred;
+    }
+.btn-inicio {
+    display: block;
+    text-align: center;
+    background-color: #333; 
+    color: white;
+    text-decoration: none; 
+    padding: 12px 24px;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-bottom: 10px; 
+    transition: background-color 0.3s;
+}
+
+.btn-inicio:hover {
+    background-color: #555; 
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Formulario de Preinscripción</h1>
+    <form>
+      <label for="nombre">Nombre completo:</label>
+      <input type="text" id="nombre" name="nombre" required />
+
+      <label for="edad">Edad:</label>
+      <input type="number" id="edad" name="edad" required />
+
+      <label for="disciplina">Disciplina que te interesa:</label>
+      <select id="disciplina" name="disciplina" required>
+        <option value="">Selecciona una opción</option>
+        <option value="Boxeo">Boxeo</option>
+        <option value="Kickboxing">Kickboxing</option>
+        <option value="Muay Thai">Muay Thai</option>
+        <option value="Grampling">Grampling</option>
+        <option value="Jiu-jitsu">Jiu-jitsu</option>
+        <option value="MMA">MMA</option>
+      </select>
+
+      <label for="telefono">Número de WhatsApp:</label>
+      <input type="tel" id="telefono" name="telefono" placeholder="+591..." required />
+<section id="back-to-home">
+<a href="index1.html" class="btn-inicio">Volver a Inicio</a>
+</section>
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+</body>
+</html>
